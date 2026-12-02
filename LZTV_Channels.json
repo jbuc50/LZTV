@@ -8,7 +8,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://103.114.11.37:8081/Colors-bangla-cinema/tracks-v1a1/mono.m3u8?token=scn"
+          "url": "http://103.114.11.37:8081/Colors-bangla-cinema/tracks-v1a1/mono.m3u8?token=sbox"
         }
       ],
       "autoPlayBackup": true
@@ -20,7 +20,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://103.114.11.37:8081/Colors-bangla/index.m3u8?token=scn"
+          "url": "http://103.114.11.37:8081/Colors-bangla/index.m3u8?token=sbox"
         }
       ],
       "autoPlayBackup": true
@@ -44,7 +44,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=scn"
+          "url": "http://103.114.11.37:8081/Jalsha-Movies/index.m3u8?token=sbox"
         }
       ],
       "autoPlayBackup": true
@@ -378,7 +378,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://103.114.11.37:8081/StarGold/index.m3u8?token=scn"
+          "url": "http://103.114.11.37:8081/StarGold/index.m3u8?token=sbox"
         }
       ],
       "autoPlayBackup": true
@@ -390,7 +390,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=scn"
+          "url": "http://103.114.11.37:8081/StarGoldSelect/index.m3u8?token=sbox"
         }
       ],
       "autoPlayBackup": true
@@ -1026,7 +1026,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://103.114.11.37:8081/Duronto/index.m3u8?token=scn"
+          "url": "http://103.114.11.37:8081/Duronto/index.m3u8?token=sbox"
         }
       ],
       "autoPlayBackup": true
@@ -1248,7 +1248,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=scn"
+          "url": "http://103.114.11.37:8081/Star-sports-1/index.m3u8?token=sbox"
         }
       ],
       "autoPlayBackup": true
@@ -1272,7 +1272,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://103.114.11.37:8081/Star-select-1/index.m3u8?token=scn"
+          "url": "http://103.114.11.37:8081/Star-select-1/index.m3u8?token=sbox"
         }
       ],
       "autoPlayBackup": true
@@ -1284,7 +1284,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://103.114.11.37:8081/Star-select-2/index.m3u8?token=scn"
+          "url": "http://103.114.11.37:8081/Star-select-2/index.m3u8?token=sbox"
         }
       ],
       "autoPlayBackup": true
@@ -1296,7 +1296,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://103.209.196.22:84/feed1001/index.m3u8"
+          "url": "https://tvsen5.aynaott.com/TnMn5kZz8/index.m3u8"
         }
       ],
       "autoPlayBackup": true
@@ -1320,7 +1320,7 @@
       "tabs": [
         {
           "name": "Main Stream",
-          "url": "http://27.124.71.27/Willow_Extra/index.m3u8"
+          "url": "https://tvsen5.aynaott.com/willowhd/index.m3u8"
         }
       ],
       "autoPlayBackup": true
